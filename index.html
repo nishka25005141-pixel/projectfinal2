@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AnimeVerse — Home</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">AnimeVerse</a>
+    <button class="nav-toggle">☰</button>
+    <nav class="site-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="series.html">Series</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <button class="theme-toggle">🌓</button>
+    </nav>
+  </header>
+
+  <!-- Background music -->
+  <audio id="bg-music" autoplay loop controls>
+    <source src="audio/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <section class="hero">
+    <img class="hero-img" src="images/hero.jpg" alt="Anime collage"/>
+    <div class="hero-content">
+      <h1>Welcome to AnimeVerse</h1>
+      <p>Explore worlds of Demon Slayer, Attack on Titan, Spy x Family and more!</p>
+      <div class="cta-row">
+        <a class="btn primary" href="series.html">Popular Series</a>
+        <a class="btn" href="gallery.html">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 AnimeVerse</p>
+  </footer>
+</body>
+</html>
